@@ -1,0 +1,2403 @@
+{
+  "sports": [
+    {
+      "sport_id": 1,
+      "sport_name": "Football",
+      "slug": "football"
+    },
+    {
+      "sport_id": 5,
+      "sport_name": "Tennis",
+      "slug": "tennis"
+    },
+    {
+      "sport_id": 3,
+      "sport_name": "Basketball",
+      "slug": "basketball"
+    },
+    {
+      "sport_id": 2,
+      "sport_name": "Ice Hockey",
+      "slug": "ice-hockey"
+    },
+    {
+      "sport_id": 13,
+      "sport_name": "Volleyball",
+      "slug": "volleyball"
+    },
+    {
+      "sport_id": 8,
+      "sport_name": "Handball",
+      "slug": "handball"
+    },
+    {
+      "sport_id": 6,
+      "sport_name": "American Football",
+      "slug": "american-football"
+    },
+    {
+      "sport_id": 7,
+      "sport_name": "Baseball",
+      "slug": "baseball"
+    }
+  ],
+  "leagues": [
+    {
+      "league_id": 1,
+      "league_name": "Champions League",
+      "country_name": "Europe",
+      "sport_id": 1
+    },
+    {
+      "league_id": 827,
+      "league_name": "Europa League",
+      "country_name": "Europe",
+      "sport_id": 1
+    },
+    {
+      "league_id": 10264,
+      "league_name": "Europa Conference League",
+      "country_name": "Europe",
+      "sport_id": 1
+    },
+    {
+      "league_id": 1876,
+      "league_name": "Premier League",
+      "country_name": "Bangladesh",
+      "sport_id": 1
+    },
+    {
+      "league_id": 5628,
+      "league_name": "Federation Cup",
+      "country_name": "Bangladesh",
+      "sport_id": 1
+    },
+    {
+      "league_id": 627,
+      "league_name": "Premier League",
+      "country_name": "England",
+      "sport_id": 1
+    },
+    {
+      "league_id": 2,
+      "league_name": "La Liga",
+      "country_name": "Spain",
+      "sport_id": 1
+    },
+    {
+      "league_id": 4,
+      "league_name": "Bundesliga",
+      "country_name": "Germany",
+      "sport_id": 1
+    },
+    {
+      "league_id": 31,
+      "league_name": "Serie A",
+      "country_name": "Italy",
+      "sport_id": 1
+    },
+    {
+      "league_id": 24,
+      "league_name": "Ligue 1",
+      "country_name": "France",
+      "sport_id": 1
+    },
+    {
+      "league_id": 1893,
+      "league_name": "ATP Australian Open",
+      "country_name": "Australia",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1897,
+      "league_name": "WTA Australian Open",
+      "country_name": "Australia",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1411,
+      "league_name": "ATP French Open",
+      "country_name": "France",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1412,
+      "league_name": "WTA French Open",
+      "country_name": "France",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1784,
+      "league_name": "ATP Wimbledon",
+      "country_name": "United Kingdom",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1785,
+      "league_name": "WTA Wimbledon",
+      "country_name": "United Kingdom",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1419,
+      "league_name": "ATP US Open",
+      "country_name": "USA",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1420,
+      "league_name": "WTA US Open",
+      "country_name": "USA",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1426,
+      "league_name": "ATP World Tour - Finals",
+      "country_name": "World",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1486,
+      "league_name": "WTA World Tour - Finals",
+      "country_name": "World",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2136,
+      "league_name": "ATP Indian Wells ",
+      "country_name": "USA",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2131,
+      "league_name": "WTA Indian Wells",
+      "country_name": "USA",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2490,
+      "league_name": "ATP Miami",
+      "country_name": "USA",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2491,
+      "league_name": "WTA Miami",
+      "country_name": "USA",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2646,
+      "league_name": "ATP Monte Carlo",
+      "country_name": "Monaco",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2694,
+      "league_name": "ATP Madrid",
+      "country_name": "Spain",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2696,
+      "league_name": "WTA Madrid",
+      "country_name": "Spain",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2713,
+      "league_name": "ATP Rome",
+      "country_name": "Italy",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2715,
+      "league_name": "WTA Rome",
+      "country_name": "Italy",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2932,
+      "league_name": "ATP Montreal",
+      "country_name": "Canada",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1510,
+      "league_name": "WTA Montreal",
+      "country_name": "Canada",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1466,
+      "league_name": "ATP Toronto",
+      "country_name": "Canada",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2930,
+      "league_name": "WTA Toronto",
+      "country_name": "Canada",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1461,
+      "league_name": "ATP Cincinnati",
+      "country_name": "USA",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1463,
+      "league_name": "WTA Cincinnati",
+      "country_name": "USA",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1443,
+      "league_name": "ATP Shanghai",
+      "country_name": "China",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1429,
+      "league_name": "ATP Paris",
+      "country_name": "France",
+      "sport_id": 5
+    },
+    {
+      "league_id": 1435,
+      "league_name": "ATP Vienna",
+      "country_name": "Austria",
+      "sport_id": 5
+    },
+    {
+      "league_id": 3286,
+      "league_name": "ATP Sofia",
+      "country_name": "Bulgaria",
+      "sport_id": 5
+    },
+    {
+      "league_id": 9131,
+      "league_name": "ATP Cup",
+      "country_name": "World",
+      "sport_id": 5
+    },
+    {
+      "league_id": 2655,
+      "league_name": "ATP Barcelona",
+      "country_name": "Spain",
+      "sport_id": 5
+    },
+    {
+      "league_id": 79,
+      "league_name": "NBA",
+      "country_name": "USA",
+      "sport_id": 3
+    },
+    {
+      "league_id": 2503,
+      "league_name": "Euroleague",
+      "country_name": "Europe",
+      "sport_id": 3
+    },
+    {
+      "league_id": 2502,
+      "league_name": "Eurobasket ",
+      "country_name": "Europe",
+      "sport_id": 3
+    },
+    {
+      "league_id": 327,
+      "league_name": "NHL",
+      "country_name": "USA",
+      "sport_id": 2
+    },
+    {
+      "league_id": 2217,
+      "league_name": "Champions League",
+      "country_name": "Europe",
+      "sport_id": 2
+    },
+    {
+      "league_id": 1678,
+      "league_name": "Champions League",
+      "country_name": "Europe",
+      "sport_id": 13
+    },
+    {
+      "league_id": 1899,
+      "league_name": "World Championship",
+      "country_name": "World",
+      "sport_id": 8
+    },
+    {
+      "league_id": 2318,
+      "league_name": "European Championship",
+      "country_name": "Europe",
+      "sport_id": 8
+    },
+    {
+      "league_id": 1991,
+      "league_name": "NFL",
+      "country_name": "USA",
+      "sport_id": 6
+    },
+    {
+      "league_id": 60,
+      "league_name": "MLB",
+      "country_name": "USA",
+      "sport_id": 7
+    }
+  ],
+  "teams": [
+    {
+      "team_id": 2333,
+      "team_name": "Brentford",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2354,
+      "team_name": "Chelsea",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2352,
+      "team_name": "Burnley",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2538,
+      "team_name": "Liverpool",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2528,
+      "team_name": "Manchester City",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2356,
+      "team_name": "Manchester United",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2,
+      "team_name": "Atletico Madrid",
+      "sport_id": 1
+    },
+    {
+      "team_id": 40,
+      "team_name": "Villarreal",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3468,
+      "team_name": "Celta de Vigo",
+      "sport_id": 1
+    },
+    {
+      "team_id": 938,
+      "team_name": "Girona FC",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3479,
+      "team_name": "Levante",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3499,
+      "team_name": "Real Betis",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3503,
+      "team_name": "Osasuna",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3485,
+      "team_name": "Rayo Vallecano",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2870,
+      "team_name": "St. Pauli",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2798,
+      "team_name": "Augsburg",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2806,
+      "team_name": "B. Monchengladbach",
+      "sport_id": 1
+    },
+    {
+      "team_id": 2831,
+      "team_name": "Werder Bremen",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3184,
+      "team_name": "Fiorentina",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3194,
+      "team_name": "Napoli",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3197,
+      "team_name": "AS Roma",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3201,
+      "team_name": "Torino",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3305,
+      "team_name": "AC Pisa 1909",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3202,
+      "team_name": "Udinese",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3180,
+      "team_name": "Atalanta",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3325,
+      "team_name": "Lecce",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3199,
+      "team_name": "Sassuolo",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3192,
+      "team_name": "Lazio",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3246,
+      "team_name": "Auxerre",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3231,
+      "team_name": "AS Monaco",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3225,
+      "team_name": "Lille",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3241,
+      "team_name": "Toulouse",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3247,
+      "team_name": "Brest",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3237,
+      "team_name": "Paris FC",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3230,
+      "team_name": "Metz",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3244,
+      "team_name": "Angers",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3236,
+      "team_name": "Paris Saint-Germain",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3224,
+      "team_name": "Lens",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3264,
+      "team_name": "Strasbourg",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3254,
+      "team_name": "Le Havre",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3349,
+      "team_name": "Feyenoord",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3355,
+      "team_name": "Heerenveen",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3368,
+      "team_name": "Twente",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3361,
+      "team_name": "NAC Breda",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3347,
+      "team_name": "S.B.V. Excelsior",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3396,
+      "team_name": "Sparta Rotterdam",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3358,
+      "team_name": "Heracles Almelo",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3339,
+      "team_name": "AZ Alkmaar",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3371,
+      "team_name": "Utrecht",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3353,
+      "team_name": "Groningen",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3398,
+      "team_name": "SC Telstar",
+      "sport_id": 1
+    },
+    {
+      "team_id": 3385,
+      "team_name": "Fortuna Sittard",
+      "sport_id": 1
+    },
+    {
+      "team_id": 5950,
+      "team_name": "Fortaleza EC",
+      "sport_id": 1
+    },
+    {
+      "team_id": 79,
+      "team_name": "Vitoria BA",
+      "sport_id": 1
+    },
+    {
+      "team_id": 177,
+      "team_name": "Gremio RS",
+      "sport_id": 1
+    },
+    {
+      "team_id": 17312,
+      "team_name": "Mirassol SP",
+      "sport_id": 1
+    },
+    {
+      "team_id": 74,
+      "team_name": "Palmeiras",
+      "sport_id": 1
+    },
+    {
+      "team_id": 80,
+      "team_name": "Internacional",
+      "sport_id": 1
+    },
+    {
+      "team_id": 206,
+      "team_name": "Fluminense",
+      "sport_id": 1
+    },
+    {
+      "team_id": 84,
+      "team_name": "Corinthians",
+      "sport_id": 1
+    },
+    {
+      "team_id": 149,
+      "team_name": "Red Bull Bragantino",
+      "sport_id": 1
+    },
+    {
+      "team_id": 167,
+      "team_name": "Sport Recife",
+      "sport_id": 1
+    },
+    {
+      "team_id": 77261,
+      "team_name": "Elsa Jacquemot",
+      "sport_id": 5
+    },
+    {
+      "team_id": 27059,
+      "team_name": "Emiliana Arango",
+      "sport_id": 5
+    },
+    {
+      "team_id": 119792,
+      "team_name": "Nikola Bartunkova",
+      "sport_id": 5
+    },
+    {
+      "team_id": 157355,
+      "team_name": "Iva Jovic",
+      "sport_id": 5
+    },
+    {
+      "team_id": 70480,
+      "team_name": "En Shuo Liang",
+      "sport_id": 5
+    },
+    {
+      "team_id": 33617,
+      "team_name": "Caty McNally",
+      "sport_id": 5
+    },
+    {
+      "team_id": 9700,
+      "team_name": "Katerina Siniakova",
+      "sport_id": 5
+    },
+    {
+      "team_id": 97018,
+      "team_name": "Talia Gibson",
+      "sport_id": 5
+    },
+    {
+      "team_id": 128140,
+      "team_name": "Tatiana Barkova",
+      "sport_id": 5
+    },
+    {
+      "team_id": 62203,
+      "team_name": "Katie Volynets",
+      "sport_id": 5
+    },
+    {
+      "team_id": 10277,
+      "team_name": "Chloe Paquet",
+      "sport_id": 5
+    },
+    {
+      "team_id": 94503,
+      "team_name": "Linda Fruhvirtova",
+      "sport_id": 5
+    },
+    {
+      "team_id": 11244,
+      "team_name": "Kyoka Okamura",
+      "sport_id": 5
+    },
+    {
+      "team_id": 14650,
+      "team_name": "Jessika Ponchet",
+      "sport_id": 5
+    },
+    {
+      "team_id": 61642,
+      "team_name": "Anastasia Zakharova",
+      "sport_id": 5
+    },
+    {
+      "team_id": 125727,
+      "team_name": "Ella Seidel",
+      "sport_id": 5
+    },
+    {
+      "team_id": 23806,
+      "team_name": "Greece",
+      "sport_id": 3
+    },
+    {
+      "team_id": 23814,
+      "team_name": "Finland",
+      "sport_id": 3
+    },
+    {
+      "team_id": 21220,
+      "team_name": "Baltimore Ravens",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21222,
+      "team_name": "Cleveland Browns",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21221,
+      "team_name": "Cincinnati Bengals",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21225,
+      "team_name": "Jacksonville Jaguars",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21247,
+      "team_name": "Dallas Cowboys",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21248,
+      "team_name": "New York Giants",
+      "sport_id": 6
+    },
+    {
+      "team_id": 29814,
+      "team_name": "Detroit Lions",
+      "sport_id": 6
+    },
+    {
+      "team_id": 29818,
+      "team_name": "Chicago Bears",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21218,
+      "team_name": "Miami Dolphins",
+      "sport_id": 6
+    },
+    {
+      "team_id": 12145,
+      "team_name": "New England Patriots",
+      "sport_id": 6
+    },
+    {
+      "team_id": 29828,
+      "team_name": "New Orleans Saints",
+      "sport_id": 6
+    },
+    {
+      "team_id": 29830,
+      "team_name": "San Francisco 49ers",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21219,
+      "team_name": "New York Jets",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21216,
+      "team_name": "Buffalo Bills",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21223,
+      "team_name": "Pittsburgh Steelers",
+      "sport_id": 6
+    },
+    {
+      "team_id": 12144,
+      "team_name": "Seattle Seahawks",
+      "sport_id": 6
+    },
+    {
+      "team_id": 21226,
+      "team_name": "Tennessee Titans",
+      "sport_id": 6
+    },
+    {
+      "team_id": 44246,
+      "team_name": "Los Angeles Rams",
+      "sport_id": 6
+    },
+    {
+      "team_id": 647,
+      "team_name": "Chicago Cubs",
+      "sport_id": 7
+    },
+    {
+      "team_id": 662,
+      "team_name": "Tampa Bay Rays",
+      "sport_id": 7
+    },
+    {
+      "team_id": 661,
+      "team_name": "Toronto Blue Jays",
+      "sport_id": 7
+    },
+    {
+      "team_id": 622,
+      "team_name": "Baltimore Orioles",
+      "sport_id": 7
+    },
+    {
+      "team_id": 664,
+      "team_name": "Washington Nationals",
+      "sport_id": 7
+    },
+    {
+      "team_id": 635,
+      "team_name": "Pittsburgh Pirates",
+      "sport_id": 7
+    },
+    {
+      "team_id": 614,
+      "team_name": "Boston Red Sox",
+      "sport_id": 7
+    },
+    {
+      "team_id": 660,
+      "team_name": "New York Yankees",
+      "sport_id": 7
+    },
+    {
+      "team_id": 666,
+      "team_name": "Miami Marlins",
+      "sport_id": 7
+    },
+    {
+      "team_id": 637,
+      "team_name": "Detroit Tigers",
+      "sport_id": 7
+    },
+    {
+      "team_id": 634,
+      "team_name": "New York Mets",
+      "sport_id": 7
+    },
+    {
+      "team_id": 627,
+      "team_name": "Texas Rangers",
+      "sport_id": 7
+    },
+    {
+      "team_id": 638,
+      "team_name": "Philadelphia Phillies",
+      "sport_id": 7
+    },
+    {
+      "team_id": 615,
+      "team_name": "Kansas City Royals",
+      "sport_id": 7
+    },
+    {
+      "team_id": 337,
+      "team_name": "Cleveland Guardians",
+      "sport_id": 7
+    },
+    {
+      "team_id": 334,
+      "team_name": "Chicago White Sox",
+      "sport_id": 7
+    },
+    {
+      "team_id": 625,
+      "team_name": "Minnesota Twins",
+      "sport_id": 7
+    },
+    {
+      "team_id": 611,
+      "team_name": "Arizona Diamondbacks",
+      "sport_id": 7
+    },
+    {
+      "team_id": 613,
+      "team_name": "Atlanta Braves",
+      "sport_id": 7
+    },
+    {
+      "team_id": 616,
+      "team_name": "Houston Astros",
+      "sport_id": 7
+    },
+    {
+      "team_id": 621,
+      "team_name": "Milwaukee Brewers",
+      "sport_id": 7
+    },
+    {
+      "team_id": 658,
+      "team_name": "St. Louis Cardinals",
+      "sport_id": 7
+    },
+    {
+      "team_id": 612,
+      "team_name": "San Diego Padres",
+      "sport_id": 7
+    },
+    {
+      "team_id": 639,
+      "team_name": "Colorado Rockies",
+      "sport_id": 7
+    },
+    {
+      "team_id": 645,
+      "team_name": "San Francisco Giants",
+      "sport_id": 7
+    },
+    {
+      "team_id": 617,
+      "team_name": "Los Angeles Dodgers",
+      "sport_id": 7
+    },
+    {
+      "team_id": 652,
+      "team_name": "Seattle Mariners",
+      "sport_id": 7
+    },
+    {
+      "team_id": 653,
+      "team_name": "Los Angeles Angels",
+      "sport_id": 7
+    },
+    {
+      "team_id": 636,
+      "team_name": "Oakland Athletics",
+      "sport_id": 7
+    },
+    {
+      "team_id": 618,
+      "team_name": "Cincinnati Reds",
+      "sport_id": 7
+    }
+  ],
+  "bookmakers": [
+    {
+      "bookmaker_id": 170,
+      "bookmaker_name": "Stake.com",
+      "rating": "9.9"
+    },
+    {
+      "bookmaker_id": 126,
+      "bookmaker_name": "bet365",
+      "rating": "9.8"
+    },
+    {
+      "bookmaker_id": 60,
+      "bookmaker_name": "1xBet",
+      "rating": "9.7"
+    },
+    {
+      "bookmaker_id": 122,
+      "bookmaker_name": "22Bet",
+      "rating": "9.6"
+    },
+    {
+      "bookmaker_id": 140,
+      "bookmaker_name": "BetVictor",
+      "rating": "9.5"
+    },
+    {
+      "bookmaker_id": 4,
+      "bookmaker_name": "Pinnacle",
+      "rating": "9.4"
+    },
+    {
+      "bookmaker_id": 624,
+      "bookmaker_name": "Fezbet",
+      "rating": "9.3"
+    },
+    {
+      "bookmaker_id": 621,
+      "bookmaker_name": "BC.Game",
+      "rating": "9.2"
+    },
+    {
+      "bookmaker_id": 585,
+      "bookmaker_name": "Powbet",
+      "rating": "9.1"
+    },
+    {
+      "bookmaker_id": 147,
+      "bookmaker_name": "Vave",
+      "rating": "9.1"
+    },
+    {
+      "bookmaker_id": 56,
+      "bookmaker_name": "Bwin",
+      "rating": "9"
+    },
+    {
+      "bookmaker_id": 521,
+      "bookmaker_name": "Betwinner",
+      "rating": "9"
+    },
+    {
+      "bookmaker_id": 662,
+      "bookmaker_name": "Luva.Bet",
+      "rating": "8.9"
+    },
+    {
+      "bookmaker_id": 661,
+      "bookmaker_name": "F12.Bet",
+      "rating": "8.9"
+    },
+    {
+      "bookmaker_id": 59,
+      "bookmaker_name": "Marathonbet",
+      "rating": "8.8"
+    },
+    {
+      "bookmaker_id": 110,
+      "bookmaker_name": "Betfair",
+      "rating": "8.8"
+    },
+    {
+      "bookmaker_id": 26,
+      "bookmaker_name": "Interwetten",
+      "rating": "8.7"
+    },
+    {
+      "bookmaker_id": 146,
+      "bookmaker_name": "20Bet",
+      "rating": "8.7"
+    },
+    {
+      "bookmaker_id": 79,
+      "bookmaker_name": "Betano",
+      "rating": "8.6"
+    },
+    {
+      "bookmaker_id": 133,
+      "bookmaker_name": "BetMGM",
+      "rating": "8.6"
+    },
+    {
+      "bookmaker_id": 663,
+      "bookmaker_name": "Funbet",
+      "rating": "8.5"
+    },
+    {
+      "bookmaker_id": 664,
+      "bookmaker_name": "Vegas Hero Sport",
+      "rating": "8.5"
+    },
+    {
+      "bookmaker_id": 666,
+      "bookmaker_name": "Bet Da Sorte",
+      "rating": "8.4"
+    },
+    {
+      "bookmaker_id": 665,
+      "bookmaker_name": "Dabble",
+      "rating": "8.4"
+    },
+    {
+      "bookmaker_id": 68,
+      "bookmaker_name": "LeoVegas Sport",
+      "rating": "8.3"
+    },
+    {
+      "bookmaker_id": 3,
+      "bookmaker_name": "Betway",
+      "rating": "8.3"
+    },
+    {
+      "bookmaker_id": 658,
+      "bookmaker_name": "Royalist Play",
+      "rating": "8.2"
+    },
+    {
+      "bookmaker_id": 659,
+      "bookmaker_name": "Wildz Sport",
+      "rating": "8.1"
+    },
+    {
+      "bookmaker_id": 660,
+      "bookmaker_name": "LetsLucky",
+      "rating": "8.1"
+    },
+    {
+      "bookmaker_id": 657,
+      "bookmaker_name": "ToonieBet",
+      "rating": "8"
+    },
+    {
+      "bookmaker_id": 655,
+      "bookmaker_name": "Puntit",
+      "rating": "8"
+    },
+    {
+      "bookmaker_id": 652,
+      "bookmaker_name": "Campobet",
+      "rating": "8"
+    },
+    {
+      "bookmaker_id": 644,
+      "bookmaker_name": "Betplays",
+      "rating": "7.9"
+    },
+    {
+      "bookmaker_id": 654,
+      "bookmaker_name": "Winpot",
+      "rating": "7.9"
+    },
+    {
+      "bookmaker_id": 651,
+      "bookmaker_name": "Bankonbet",
+      "rating": "7.8"
+    },
+    {
+      "bookmaker_id": 650,
+      "bookmaker_name": "Riobet Sport",
+      "rating": "7.7"
+    },
+    {
+      "bookmaker_id": 649,
+      "bookmaker_name": "Betiton",
+      "rating": "7.7"
+    },
+    {
+      "bookmaker_id": 648,
+      "bookmaker_name": "We88",
+      "rating": "7.6"
+    },
+    {
+      "bookmaker_id": 71,
+      "bookmaker_name": "Novibet",
+      "rating": "7.6"
+    },
+    {
+      "bookmaker_id": 647,
+      "bookmaker_name": "12Play",
+      "rating": "7.5"
+    },
+    {
+      "bookmaker_id": 643,
+      "bookmaker_name": "Batery-bet",
+      "rating": "7.5"
+    },
+    {
+      "bookmaker_id": 49,
+      "bookmaker_name": "bet-at-home",
+      "rating": "7.4"
+    },
+    {
+      "bookmaker_id": 645,
+      "bookmaker_name": "Brazino777",
+      "rating": "7.4"
+    },
+    {
+      "bookmaker_id": 646,
+      "bookmaker_name": "RTbet",
+      "rating": "7.3"
+    },
+    {
+      "bookmaker_id": 640,
+      "bookmaker_name": "Onabet",
+      "rating": "7.3"
+    },
+    {
+      "bookmaker_id": 641,
+      "bookmaker_name": "Esportes da Sorte",
+      "rating": "7.3"
+    },
+    {
+      "bookmaker_id": 495,
+      "bookmaker_name": "FanDuel",
+      "rating": "7.2"
+    },
+    {
+      "bookmaker_id": 121,
+      "bookmaker_name": "Melbet",
+      "rating": "7.2"
+    },
+    {
+      "bookmaker_id": 500,
+      "bookmaker_name": "Caesars",
+      "rating": "7.1"
+    },
+    {
+      "bookmaker_id": 629,
+      "bookmaker_name": "Fanatics",
+      "rating": "7"
+    },
+    {
+      "bookmaker_id": 505,
+      "bookmaker_name": "Лига Ставок Ру",
+      "rating": "7"
+    },
+    {
+      "bookmaker_id": 494,
+      "bookmaker_name": "DraftKings",
+      "rating": "6.9"
+    },
+    {
+      "bookmaker_id": 638,
+      "bookmaker_name": "Hard Rock Bet",
+      "rating": "6.9"
+    },
+    {
+      "bookmaker_id": 639,
+      "bookmaker_name": "JugaBet",
+      "rating": "6.8"
+    },
+    {
+      "bookmaker_id": 637,
+      "bookmaker_name": "Merkurbets",
+      "rating": "6.8"
+    },
+    {
+      "bookmaker_id": 636,
+      "bookmaker_name": "PowerPlay",
+      "rating": "6.8"
+    },
+    {
+      "bookmaker_id": 633,
+      "bookmaker_name": "All British Casino",
+      "rating": "6.7"
+    },
+    {
+      "bookmaker_id": 504,
+      "bookmaker_name": "Betobet",
+      "rating": "6.7"
+    },
+    {
+      "bookmaker_id": 116,
+      "bookmaker_name": "1Bet",
+      "rating": "6.6"
+    },
+    {
+      "bookmaker_id": 635,
+      "bookmaker_name": "Cashwin",
+      "rating": "6.6"
+    },
+    {
+      "bookmaker_id": 6,
+      "bookmaker_name": "Unibet",
+      "rating": "6.5"
+    },
+    {
+      "bookmaker_id": 183,
+      "bookmaker_name": "Mystake",
+      "rating": "6.5"
+    },
+    {
+      "bookmaker_id": 64,
+      "bookmaker_name": "LVBET",
+      "rating": "6.4"
+    },
+    {
+      "bookmaker_id": 70,
+      "bookmaker_name": "Vbet Sport",
+      "rating": "6.4"
+    },
+    {
+      "bookmaker_id": 88,
+      "bookmaker_name": "888sport",
+      "rating": "6.3"
+    },
+    {
+      "bookmaker_id": 653,
+      "bookmaker_name": "Ballybet",
+      "rating": "6.2"
+    },
+    {
+      "bookmaker_id": 632,
+      "bookmaker_name": "Nine Casino",
+      "rating": "6.2"
+    },
+    {
+      "bookmaker_id": 1,
+      "bookmaker_name": "NetBet",
+      "rating": "6.1"
+    },
+    {
+      "bookmaker_id": 331,
+      "bookmaker_name": "Bzeebet",
+      "rating": "6.1"
+    },
+    {
+      "bookmaker_id": 626,
+      "bookmaker_name": "Galera.Bet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 628,
+      "bookmaker_name": "BetKwiff",
+      "rating": "5.9"
+    },
+    {
+      "bookmaker_id": 280,
+      "bookmaker_name": "Betibet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 8,
+      "bookmaker_name": "GG.BET",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 51,
+      "bookmaker_name": "Betsafe",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 625,
+      "bookmaker_name": "Admiralbet IT",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 330,
+      "bookmaker_name": "HeySpin",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 117,
+      "bookmaker_name": "Weltbet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 403,
+      "bookmaker_name": "BlueChip",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 402,
+      "bookmaker_name": "Roobet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 50,
+      "bookmaker_name": "Betsson",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 108,
+      "bookmaker_name": "Mostbet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 490,
+      "bookmaker_name": "BetRivers",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 502,
+      "bookmaker_name": "Borgata",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 642,
+      "bookmaker_name": "Desert Diamond",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 594,
+      "bookmaker_name": "BK8",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 546,
+      "bookmaker_name": "1xBit",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 545,
+      "bookmaker_name": "Sportsbet.io",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 184,
+      "bookmaker_name": "Goldenbet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 181,
+      "bookmaker_name": "Jackbit",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 182,
+      "bookmaker_name": "Freshbet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 145,
+      "bookmaker_name": "Ivibet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 14,
+      "bookmaker_name": "Dafabet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 619,
+      "bookmaker_name": "CasiTabi Sport",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 274,
+      "bookmaker_name": "10bet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 67,
+      "bookmaker_name": "BetUK",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 582,
+      "bookmaker_name": "N1Bet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 603,
+      "bookmaker_name": "4rabet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 124,
+      "bookmaker_name": "Megapari",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 90,
+      "bookmaker_name": "bet90",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 606,
+      "bookmaker_name": "Sportingwin",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 609,
+      "bookmaker_name": "France Pari",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 69,
+      "bookmaker_name": "Casumo Sport",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 468,
+      "bookmaker_name": "Caliente",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 593,
+      "bookmaker_name": "Starcasino.it",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 63,
+      "bookmaker_name": "LSbet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 13,
+      "bookmaker_name": "Sportingbet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 42,
+      "bookmaker_name": "William Hill",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 525,
+      "bookmaker_name": "Bet777",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 567,
+      "bookmaker_name": "Rivalry",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 554,
+      "bookmaker_name": "Cloudbet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 127,
+      "bookmaker_name": "Bet365 NJ",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 510,
+      "bookmaker_name": "Bet9ja",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 547,
+      "bookmaker_name": "Sports Interaction",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 551,
+      "bookmaker_name": "Coolbet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 550,
+      "bookmaker_name": "DoradoBet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 533,
+      "bookmaker_name": "TeApuesto",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 143,
+      "bookmaker_name": "Codere",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 586,
+      "bookmaker_name": "Giocodigitale",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 552,
+      "bookmaker_name": "Betcris",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 101,
+      "bookmaker_name": "NetBet IT",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 522,
+      "bookmaker_name": "Yajuego",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 528,
+      "bookmaker_name": "Paf.es",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 600,
+      "bookmaker_name": "Winamax Sport",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 144,
+      "bookmaker_name": "TonyBet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 482,
+      "bookmaker_name": "Леон",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 579,
+      "bookmaker_name": "GanaBet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 523,
+      "bookmaker_name": "Bingoal",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 541,
+      "bookmaker_name": "RaceBets",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 17,
+      "bookmaker_name": "Ladbrokes",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 47,
+      "bookmaker_name": "Coral",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 503,
+      "bookmaker_name": "Nossaaposta",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 577,
+      "bookmaker_name": "Inkabet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 534,
+      "bookmaker_name": "Admiralbet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 12,
+      "bookmaker_name": "Rivalo",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 5,
+      "bookmaker_name": "Expekt",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 573,
+      "bookmaker_name": "Hollywoodbets",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 506,
+      "bookmaker_name": "Pin-up",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 136,
+      "bookmaker_name": "sunmaker sport",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 139,
+      "bookmaker_name": "Parimatch",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 61,
+      "bookmaker_name": "Bovada",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 35,
+      "bookmaker_name": "betFIRST",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 511,
+      "bookmaker_name": "Betcity",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 91,
+      "bookmaker_name": "SpeedyBet",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 11,
+      "bookmaker_name": "Tipico",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 84,
+      "bookmaker_name": "Paddy Power",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 479,
+      "bookmaker_name": "Betflag",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 590,
+      "bookmaker_name": "SportPesa",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 55,
+      "bookmaker_name": "Bets10",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 472,
+      "bookmaker_name": "Betfred",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 469,
+      "bookmaker_name": "Paston",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 601,
+      "bookmaker_name": "Partouche",
+      "rating": "6"
+    },
+    {
+      "bookmaker_id": 111,
+      "bookmaker_name": "Betfair EX",
+      "rating": null
+    },
+    {
+      "bookmaker_id": 656,
+      "bookmaker_name": "Proline+",
+      "rating": null
+    }
+  ],
+  "matches": [
+    {
+      "match_id": 9401685,
+      "league_id": 627,
+      "home_team_id": 2333,
+      "away_team_id": 2354,
+      "start_time": "2025-09-13 19:00:00+00",
+      "home_score": 2,
+      "away_score": 2
+    },
+    {
+      "match_id": 9401686,
+      "league_id": 627,
+      "home_team_id": 2352,
+      "away_team_id": 2538,
+      "start_time": "2025-09-14 13:00:00+00",
+      "home_score": 0,
+      "away_score": 1
+    },
+    {
+      "match_id": 9401690,
+      "league_id": 627,
+      "home_team_id": 2528,
+      "away_team_id": 2356,
+      "start_time": "2025-09-14 15:30:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9433183,
+      "league_id": 2,
+      "home_team_id": 2,
+      "away_team_id": 40,
+      "start_time": "2025-09-13 19:00:00+00",
+      "home_score": 2,
+      "away_score": 0
+    },
+    {
+      "match_id": 9432978,
+      "league_id": 2,
+      "home_team_id": 3468,
+      "away_team_id": 938,
+      "start_time": "2025-09-14 12:00:00+00",
+      "home_score": 1,
+      "away_score": 1
+    },
+    {
+      "match_id": 9432983,
+      "league_id": 2,
+      "home_team_id": 3479,
+      "away_team_id": 3499,
+      "start_time": "2025-09-14 14:15:00+00",
+      "home_score": 2,
+      "away_score": 1
+    },
+    {
+      "match_id": 9432981,
+      "league_id": 2,
+      "home_team_id": 3503,
+      "away_team_id": 3485,
+      "start_time": "2025-09-14 16:30:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9421003,
+      "league_id": 4,
+      "home_team_id": 2870,
+      "away_team_id": 2798,
+      "start_time": "2025-09-14 13:30:00+00",
+      "home_score": 1,
+      "away_score": 1
+    },
+    {
+      "match_id": 9421000,
+      "league_id": 4,
+      "home_team_id": 2806,
+      "away_team_id": 2831,
+      "start_time": "2025-09-14 15:30:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9384211,
+      "league_id": 31,
+      "home_team_id": 3184,
+      "away_team_id": 3194,
+      "start_time": "2025-09-13 18:45:00+00",
+      "home_score": 1,
+      "away_score": 3
+    },
+    {
+      "match_id": 9384215,
+      "league_id": 31,
+      "home_team_id": 3197,
+      "away_team_id": 3201,
+      "start_time": "2025-09-14 10:30:00+00",
+      "home_score": 0,
+      "away_score": 1
+    },
+    {
+      "match_id": 9384214,
+      "league_id": 31,
+      "home_team_id": 3305,
+      "away_team_id": 3202,
+      "start_time": "2025-09-14 13:00:00+00",
+      "home_score": 0,
+      "away_score": 1
+    },
+    {
+      "match_id": 9384218,
+      "league_id": 31,
+      "home_team_id": 3180,
+      "away_team_id": 3325,
+      "start_time": "2025-09-14 13:00:00+00",
+      "home_score": 4,
+      "away_score": 1
+    },
+    {
+      "match_id": 9384216,
+      "league_id": 31,
+      "home_team_id": 3199,
+      "away_team_id": 3192,
+      "start_time": "2025-09-14 16:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9423239,
+      "league_id": 24,
+      "home_team_id": 3246,
+      "away_team_id": 3231,
+      "start_time": "2025-09-13 19:05:00+00",
+      "home_score": 1,
+      "away_score": 2
+    },
+    {
+      "match_id": 9423244,
+      "league_id": 24,
+      "home_team_id": 3225,
+      "away_team_id": 3241,
+      "start_time": "2025-09-14 13:00:00+00",
+      "home_score": 2,
+      "away_score": 1
+    },
+    {
+      "match_id": 9423242,
+      "league_id": 24,
+      "home_team_id": 3247,
+      "away_team_id": 3237,
+      "start_time": "2025-09-14 15:15:00+00",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "match_id": 9423241,
+      "league_id": 24,
+      "home_team_id": 3230,
+      "away_team_id": 3244,
+      "start_time": "2025-09-14 15:15:00+00",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "match_id": 9423238,
+      "league_id": 24,
+      "home_team_id": 3236,
+      "away_team_id": 3224,
+      "start_time": "2025-09-14 15:15:00+00",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "match_id": 9423243,
+      "league_id": 24,
+      "home_team_id": 3264,
+      "away_team_id": 3254,
+      "start_time": "2025-09-14 15:15:00+00",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
+      "match_id": 9404761,
+      "league_id": 143,
+      "home_team_id": 3349,
+      "away_team_id": 3355,
+      "start_time": "2025-09-13 19:00:00+00",
+      "home_score": 1,
+      "away_score": 0
+    },
+    {
+      "match_id": 9404760,
+      "league_id": 143,
+      "home_team_id": 3368,
+      "away_team_id": 3361,
+      "start_time": "2025-09-13 19:00:00+00",
+      "home_score": 2,
+      "away_score": 2
+    },
+    {
+      "match_id": 9404762,
+      "league_id": 143,
+      "home_team_id": 3347,
+      "away_team_id": 3396,
+      "start_time": "2025-09-14 10:15:00+00",
+      "home_score": 0,
+      "away_score": 1
+    },
+    {
+      "match_id": 9404764,
+      "league_id": 143,
+      "home_team_id": 3358,
+      "away_team_id": 3339,
+      "start_time": "2025-09-14 12:30:00+00",
+      "home_score": 1,
+      "away_score": 2
+    },
+    {
+      "match_id": 9404763,
+      "league_id": 143,
+      "home_team_id": 3371,
+      "away_team_id": 3353,
+      "start_time": "2025-09-14 12:30:00+00",
+      "home_score": 0,
+      "away_score": 1
+    },
+    {
+      "match_id": 9404707,
+      "league_id": 143,
+      "home_team_id": 3398,
+      "away_team_id": 3385,
+      "start_time": "2025-09-14 14:45:00+00",
+      "home_score": 0,
+      "away_score": 1
+    },
+    {
+      "match_id": 9176122,
+      "league_id": 21,
+      "home_team_id": 5950,
+      "away_team_id": 79,
+      "start_time": "2025-09-13 19:00:00+00",
+      "home_score": 2,
+      "away_score": 0
+    },
+    {
+      "match_id": 9176120,
+      "league_id": 21,
+      "home_team_id": 177,
+      "away_team_id": 17312,
+      "start_time": "2025-09-13 19:00:00+00",
+      "home_score": 0,
+      "away_score": 1
+    },
+    {
+      "match_id": 9176115,
+      "league_id": 21,
+      "home_team_id": 74,
+      "away_team_id": 80,
+      "start_time": "2025-09-13 21:30:00+00",
+      "home_score": 4,
+      "away_score": 1
+    },
+    {
+      "match_id": 9176113,
+      "league_id": 21,
+      "home_team_id": 206,
+      "away_team_id": 84,
+      "start_time": "2025-09-14 00:00:00+00",
+      "home_score": 0,
+      "away_score": 1
+    },
+    {
+      "match_id": 9176118,
+      "league_id": 21,
+      "home_team_id": 149,
+      "away_team_id": 167,
+      "start_time": "2025-09-14 14:00:00+00",
+      "home_score": 1,
+      "away_score": 0
+    },
+    {
+      "match_id": 9653564,
+      "league_id": 8309,
+      "home_team_id": 77261,
+      "away_team_id": 27059,
+      "start_time": "2025-09-13 22:00:00+00",
+      "home_score": 0,
+      "away_score": 2
+    },
+    {
+      "match_id": 9653601,
+      "league_id": 8309,
+      "home_team_id": 119792,
+      "away_team_id": 157355,
+      "start_time": "2025-09-14 00:10:00+00",
+      "home_score": 1,
+      "away_score": 2
+    },
+    {
+      "match_id": 9653686,
+      "league_id": 1500,
+      "home_team_id": 70480,
+      "away_team_id": 33617,
+      "start_time": "2025-09-14 02:00:00+00",
+      "home_score": 0,
+      "away_score": 2
+    },
+    {
+      "match_id": 9653687,
+      "league_id": 1500,
+      "home_team_id": 9700,
+      "away_team_id": 97018,
+      "start_time": "2025-09-14 02:00:00+00",
+      "home_score": 2,
+      "away_score": 0
+    },
+    {
+      "match_id": 9653685,
+      "league_id": 1500,
+      "home_team_id": 128140,
+      "away_team_id": 62203,
+      "start_time": "2025-09-14 02:00:00+00",
+      "home_score": 2,
+      "away_score": 0
+    },
+    {
+      "match_id": 9653754,
+      "league_id": 1500,
+      "home_team_id": 10277,
+      "away_team_id": 94503,
+      "start_time": "2025-09-14 03:35:00+00",
+      "home_score": 1,
+      "away_score": 2
+    },
+    {
+      "match_id": 9653914,
+      "league_id": 1500,
+      "home_team_id": 11244,
+      "away_team_id": 14650,
+      "start_time": "2025-09-14 04:30:00+00",
+      "home_score": 1,
+      "away_score": 2
+    },
+    {
+      "match_id": 9653913,
+      "league_id": 1500,
+      "home_team_id": 61642,
+      "away_team_id": 125727,
+      "start_time": "2025-09-14 06:45:00+00",
+      "home_score": 1,
+      "away_score": 2
+    },
+    {
+      "match_id": 9653318,
+      "league_id": 2502,
+      "home_team_id": 23806,
+      "away_team_id": 23814,
+      "start_time": "2025-09-14 14:00:00+00",
+      "home_score": 53,
+      "away_score": 43
+    },
+    {
+      "match_id": 9349951,
+      "league_id": 1991,
+      "home_team_id": 21220,
+      "away_team_id": 21222,
+      "start_time": "2025-09-14 17:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9349949,
+      "league_id": 1991,
+      "home_team_id": 21221,
+      "away_team_id": 21225,
+      "start_time": "2025-09-14 17:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9349944,
+      "league_id": 1991,
+      "home_team_id": 21247,
+      "away_team_id": 21248,
+      "start_time": "2025-09-14 17:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9349942,
+      "league_id": 1991,
+      "home_team_id": 29814,
+      "away_team_id": 29818,
+      "start_time": "2025-09-14 17:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9349943,
+      "league_id": 1991,
+      "home_team_id": 21218,
+      "away_team_id": 12145,
+      "start_time": "2025-09-14 17:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9349946,
+      "league_id": 1991,
+      "home_team_id": 29828,
+      "away_team_id": 29830,
+      "start_time": "2025-09-14 17:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9349953,
+      "league_id": 1991,
+      "home_team_id": 21219,
+      "away_team_id": 21216,
+      "start_time": "2025-09-14 17:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9349940,
+      "league_id": 1991,
+      "home_team_id": 21223,
+      "away_team_id": 12144,
+      "start_time": "2025-09-14 17:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 9349937,
+      "league_id": 1991,
+      "home_team_id": 21226,
+      "away_team_id": 44246,
+      "start_time": "2025-09-14 17:00:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 8982149,
+      "league_id": 60,
+      "home_team_id": 647,
+      "away_team_id": 662,
+      "start_time": "2025-09-13 18:20:00+00",
+      "home_score": 4,
+      "away_score": 5
+    },
+    {
+      "match_id": 8982141,
+      "league_id": 60,
+      "home_team_id": 661,
+      "away_team_id": 622,
+      "start_time": "2025-09-13 19:07:00+00",
+      "home_score": 5,
+      "away_score": 4
+    },
+    {
+      "match_id": 8982209,
+      "league_id": 60,
+      "home_team_id": 664,
+      "away_team_id": 635,
+      "start_time": "2025-09-13 20:05:00+00",
+      "home_score": 1,
+      "away_score": 5
+    },
+    {
+      "match_id": 8982152,
+      "league_id": 60,
+      "home_team_id": 614,
+      "away_team_id": 660,
+      "start_time": "2025-09-13 20:10:00+00",
+      "home_score": 3,
+      "away_score": 5
+    },
+    {
+      "match_id": 8982453,
+      "league_id": 60,
+      "home_team_id": 666,
+      "away_team_id": 637,
+      "start_time": "2025-09-13 20:10:00+00",
+      "home_score": 6,
+      "away_score": 4
+    },
+    {
+      "match_id": 8981923,
+      "league_id": 60,
+      "home_team_id": 634,
+      "away_team_id": 627,
+      "start_time": "2025-09-13 20:10:00+00",
+      "home_score": 2,
+      "away_score": 3
+    },
+    {
+      "match_id": 8982305,
+      "league_id": 60,
+      "home_team_id": 638,
+      "away_team_id": 615,
+      "start_time": "2025-09-13 22:05:00+00",
+      "home_score": 8,
+      "away_score": 6
+    },
+    {
+      "match_id": 8982302,
+      "league_id": 60,
+      "home_team_id": 337,
+      "away_team_id": 334,
+      "start_time": "2025-09-13 22:10:00+00",
+      "home_score": 3,
+      "away_score": 1
+    },
+    {
+      "match_id": 8982241,
+      "league_id": 60,
+      "home_team_id": 625,
+      "away_team_id": 611,
+      "start_time": "2025-09-13 23:10:00+00",
+      "home_score": 2,
+      "away_score": 5
+    },
+    {
+      "match_id": 8982367,
+      "league_id": 60,
+      "home_team_id": 613,
+      "away_team_id": 616,
+      "start_time": "2025-09-13 23:15:00+00",
+      "home_score": 2,
+      "away_score": 6
+    },
+    {
+      "match_id": 8982187,
+      "league_id": 60,
+      "home_team_id": 621,
+      "away_team_id": 658,
+      "start_time": "2025-09-14 00:15:00+00",
+      "home_score": 9,
+      "away_score": 8
+    },
+    {
+      "match_id": 8982050,
+      "league_id": 60,
+      "home_team_id": 612,
+      "away_team_id": 639,
+      "start_time": "2025-09-14 00:40:00+00",
+      "home_score": 11,
+      "away_score": 3
+    },
+    {
+      "match_id": 8981920,
+      "league_id": 60,
+      "home_team_id": 645,
+      "away_team_id": 617,
+      "start_time": "2025-09-14 01:05:00+00",
+      "home_score": 7,
+      "away_score": 13
+    },
+    {
+      "match_id": 8982301,
+      "league_id": 60,
+      "home_team_id": 652,
+      "away_team_id": 653,
+      "start_time": "2025-09-14 01:40:00+00",
+      "home_score": 5,
+      "away_score": 3
+    },
+    {
+      "match_id": 8982431,
+      "league_id": 60,
+      "home_team_id": 636,
+      "away_team_id": 618,
+      "start_time": "2025-09-14 02:05:00+00",
+      "home_score": 11,
+      "away_score": 5
+    },
+    {
+      "match_id": 8982286,
+      "league_id": 60,
+      "home_team_id": 664,
+      "away_team_id": 635,
+      "start_time": "2025-09-14 15:35:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 8982108,
+      "league_id": 60,
+      "home_team_id": 613,
+      "away_team_id": 616,
+      "start_time": "2025-09-14 17:35:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 8982231,
+      "league_id": 60,
+      "home_team_id": 638,
+      "away_team_id": 615,
+      "start_time": "2025-09-14 17:35:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 8981964,
+      "league_id": 60,
+      "home_team_id": 661,
+      "away_team_id": 622,
+      "start_time": "2025-09-14 17:37:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 8982006,
+      "league_id": 60,
+      "home_team_id": 337,
+      "away_team_id": 334,
+      "start_time": "2025-09-14 17:40:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 8982445,
+      "league_id": 60,
+      "home_team_id": 666,
+      "away_team_id": 637,
+      "start_time": "2025-09-14 17:40:00+00",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "match_id": 8982203,
+      "league_id": 60,
+      "home_team_id": 634,
+      "away_team_id": 627,
+      "start_time": "2025-09-14 17:40:00+00",
+      "home_score": null,
+      "away_score": null
+    }
+  ],
+  "odds": []
+}
